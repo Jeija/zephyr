@@ -218,7 +218,7 @@ static inline uint32_t ll_func_spi_is_busy(SPI_TypeDef *spi)
 static inline void ll_func_set_fifo_threshold_8bit(SPI_TypeDef *spi)
 {
 #if DT_HAS_COMPAT_STATUS_OKAY(st_stm32h7_spi)
-	LL_SPI_SetFIFOThreshold(spi, LL_SPI_FIFO_TH_01DATA);
+	LL_SPI_SetFIFOThreshold(spi, LL_SPI_FIFO_TH_08DATA);
 #else
 	LL_SPI_SetRxFIFOThreshold(spi, LL_SPI_RX_FIFO_TH_QUARTER);
 #endif /* st_stm32h7_spi */

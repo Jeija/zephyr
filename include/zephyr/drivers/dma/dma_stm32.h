@@ -82,7 +82,7 @@
 #if DT_HAS_COMPAT_STATUS_OKAY(st_stm32_dma_v1)
 #define STM32_DMA_FEATURES_FIFO_THRESHOLD(features)	(features & 0x3)
 #else
-#define STM32_DMA_FEATURES_FIFO_THRESHOLD(features)	0
+#define STM32_DMA_FEATURES_FIFO_THRESHOLD(features)	8
 #endif
 
 #if defined(CONFIG_SOC_SERIES_STM32H5X) || defined(CONFIG_SOC_SERIES_STM32H7RSX) ||                \
